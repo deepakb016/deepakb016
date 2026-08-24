@@ -12,6 +12,6 @@ Skills:   REACT / JS / HTML / CSS/ PYTHON
 
 [My Portfolio](https://deepakb016.github.io/deepakb016/)
 
-[![Deepak GitHub stats](https://github-readme-stats.vercel.app/api?username=deepakb016)](https://github.com/anuraghazra/github-readme-stats)
+
 
 
